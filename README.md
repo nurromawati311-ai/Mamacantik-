@@ -198,7 +198,7 @@
       <div class="photo-card">
         <!-- Ganti area ini dengan foto ibu: <img src="foto-ibu.jpg" alt="Foto Ibu" style="width:100%;border-radius:13px;display:block"> -->
         <div class="photo-placeholder">
-          <div><strong>Foto Ibu & Aku</strong>Letakkan foto kalian di sini 💗<br>Nama file foto bisa: foto-ibu.jpg</div>
+          <div><strong>Mama Ayu Rahayu</strong>Letakkan foto kalian di sini 💗<br>Nama file foto bisa: foto-ibu.jpg</div>
         </div>
       </div>
     </div>
