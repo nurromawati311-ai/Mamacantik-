@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#fff4f5">
-  <title>Untuk Ibu — Hari Ibu 2026</title>
+  <title>Untuk Mama Ayu Rahayu — Hari Ibu 2026</title>
   <style>
     :root {
       --rose: #c65f82;
@@ -196,9 +196,9 @@
            </p>
       
       <div class="photo-card">
-        <!-- Ganti area ini dengan foto ibu: <img src="foto-ibu.jpg" alt="Foto Ibu" style="width:100%;border-radius:13px;display:block"> -->
+        <!-- Ganti area ini dengan foto ibu: <img src="foto-ibu.jpg" alt="Mama Cantik" style="width:100%;border-radius:13px;display:block"> -->
         <div class="photo-placeholder">
-          <div><strong>Mama Ayu Rahayu</strong>Letakkan foto kalian di sini 💗<br>Nama file foto bisa: foto-ibu.jpg</div>
+          <div><strong>Mama Ayu Rahayu</strong>Mama Ayu Rahayu bisa di panggil Mama Cantik oleh anaknya ketika mama marah 💗<br>Nama file foto bisa: foto-ibu.jpg</div>
         </div>
       </div>
     </div>
