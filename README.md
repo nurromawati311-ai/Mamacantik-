@@ -192,6 +192,9 @@
     <div class="wrap">
       <h2 class="section-title">My Favorite Person</h2>
       <p class="section-note">Satu sosok dengan cinta yang tidak pernah tergantikan.</p>
+         <p class="section-note">Hari ibu untuk mamaku tercinta kau adalah sayap pelindung bagi ku tanpa mu aku tidak bisa sebesar sekarang kau bagaikan matahari yang terus bersinar Kau adalah orang yang paling kuat Kau adalah sayap bagi ku Kau adalah wanita terkuat yang pernah saya lihat Kau juga adalah satu satu nya harapan hidup untuku Tanpa mu aku tidak bisa sebesar ini Tanpa mu aku tidak bisa menikmati dunia ini Maaf ma jika Rohma salah Maaf jika Rohma membuat mu kesal Rohma sayang sama mama Mah jangan tinggalkan Rohma ya Rohma hanya punya mama di dunia ini
+           </p>
+      
       <div class="photo-card">
         <!-- Ganti area ini dengan foto ibu: <img src="foto-ibu.jpg" alt="Foto Ibu" style="width:100%;border-radius:13px;display:block"> -->
         <div class="photo-placeholder">
@@ -213,16 +216,16 @@
           tidak selalu bisa aku balas dengan kata-kata.
         </p>
         <p>
-          Maaf jika selama ini masih ada sikap dan perkataanku yang membuat Ibu sedih.
+          Maaf jika selama ini masih ada sikap dan perkataanku yang membuat Mama sedih.
           Aku mungkin belum bisa menjadi anak yang sempurna, tetapi aku ingin terus belajar
-          menjadi anak yang bisa membuat Ibu bangga.
+          menjadi anak yang bisa membuat Mama bangga.
         </p>
         <p>
-          Semoga Ibu selalu diberi kesehatan, kebahagiaan, umur yang penuh berkah,
+          Semoga Mama selalu diberi kesehatan, kebahagiaan, umur yang penuh berkah,
           dan hari-hari yang dipenuhi hal baik. Jangan pernah merasa sendirian,
-          karena aku selalu menyayangi Ibu.
+          karena aku selalu menyayangi Mama.
         </p>
-        <p>Selamat Hari Ibu. Terima kasih sudah menjadi Ibu terbaik dalam hidupku.</p>
+        <p>Selamat Hari Ibu. Terima kasih sudah menjadi Mama terbaik dalam hidupku.</p>
         <div class="signature">Dengan cinta,<br>Anakmu ♡</div>
       </article>
     </div>
@@ -242,7 +245,7 @@
 
   <footer>
     Dibuat dengan penuh cinta untuk Ibu · 22 Desember 2026<br>
-    <span>“Cinta Ibu adalah rumah yang selalu ingin aku tuju.”</span>
+    <span>“Cinta Mama adalah rumah yang selalu ingin aku tuju.”</span>
   </footer>
 
   <script>
